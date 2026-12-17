@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Fisching (Beta II)</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🎣</text></svg>">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="player">
+    <div id="controls">
+      <button id="flag-button" title="Green flag (restart)" aria-label="Green flag">
+        <svg viewBox="0 0 24 24" width="22" height="22"><path d="M5 3v18" stroke="#3d8a2a" stroke-width="2.4" stroke-linecap="round"/><path d="M6 4c3-1.6 5.5 1.6 8.5 0S19 4 19 4v9s-1.5 1.6-4.5 0-5.5 1.6-8.5 0z" fill="#4cbf56" stroke="#3d8a2a" stroke-width="1.4" stroke-linejoin="round"/></svg>
+      </button>
+      <span id="title">Fisching <small>(Beta II)</small></span>
+      <button id="fullscreen-button" title="Full screen" aria-label="Full screen">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg>
+      </button>
+    </div>
+    <div id="stage-wrap">
+      <canvas id="stage" width="480" height="360"></canvas>
+      <div id="monitors"></div>
+      <div id="start-overlay">
+        <div class="start-box">
+          <div class="flag-circle">
+            <svg viewBox="0 0 24 24" width="64" height="64"><path d="M5 3v18" stroke="#3d8a2a" stroke-width="2.4" stroke-linecap="round"/><path d="M6 4c3-1.6 5.5 1.6 8.5 0S19 4 19 4v9s-1.5 1.6-4.5 0-5.5 1.6-8.5 0z" fill="#4cbf56" stroke="#3d8a2a" stroke-width="1.4" stroke-linejoin="round"/></svg>
+          </div>
+          <div class="load-bar"><div id="load-progress"></div></div>
+          <p class="start-text"><span class="loading-label">Loading…</span><span class="ready-label">Click to play</span></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Plain <script> tags (not modules) so the game also runs when you just double-click index.html. -->
+  <script src="js/assets.js"></script>
+  <script src="js/hitmasks.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/progression.js"></script>
+  <script src="js/fish-pools.js"></script>
+  <script src="js/game.js"></script>
+  <!-- Developer admin panel: only shows after opening the game with ?dev. Delete this line to leave it out. -->
+  <script src="js/admin.js"></script>
+</body>
+</html>
